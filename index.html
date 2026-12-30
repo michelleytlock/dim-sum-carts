@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#163f39">
+  <title>One Summer · 福滿茶樓</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="game" class="opening" aria-label="One Summer">
+    <header>
+      <strong id="sitting"></strong>
+      <span id="paid"></span>
+      <span id="money"></span>
+      <button id="pause" aria-label="Pause"><i></i><i></i></button>
+    </header>
+    <section id="floor" aria-label="Dining room">
+      <div class="light"></div>
+      <div class="wisps"><i></i><i></i><i></i></div>
+      <div id="host"></div>
+      <button id="kitchen" data-stop="-1">
+        <span aria-hidden="true">↻</span> Kitchen
+        <span class="markers"></span>
+      </button>
+      <div id="tables"></div>
+      <small id="waiting" hidden></small>
+    </section>
+    <footer>
+      <div id="guidance">
+        <div id="mum"></div>
+        <span id="tip" aria-live="polite"></span>
+      </div>
+      <section id="tea" aria-label="Choose tea" hidden>
+        <strong id="request" aria-live="polite"></strong>
+        <div id="choices"></div>
+      </section>
+      <div id="roles"></div>
+    </footer>
+    <div id="veil">
+      <section id="paper" role="dialog" aria-labelledby="title">
+        <div id="eyebrow">Level 1</div>
+        <h1 id="title"></h1>
+        <div id="story"></div>
+        <button id="go"></button>
+        <div id="levels" hidden></div>
+        <button id="sound" hidden></button>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

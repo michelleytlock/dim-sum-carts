@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 560" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#af5c34"/><stop offset=".22" stop-color="#91452c"/><stop offset="1" stop-color="#572d26"/>
+    </linearGradient>
+    <linearGradient id="light" x2=".2" y2="1">
+      <stop stop-color="#fffbd9"/><stop offset="1" stop-color="#ffbf67"/>
+    </linearGradient>
+    <radialGradient id="silk" cx=".4" cy=".38" r=".64">
+      <stop stop-color="#ffaf53"/><stop offset=".58" stop-color="#e8542e"/><stop offset="1" stop-color="#a42021"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="1" y2="0">
+      <stop stop-color="#542719" stop-opacity=".32"/><stop offset=".06" stop-color="#b56426" stop-opacity=".05"/>
+      <stop offset=".94" stop-color="#b56426" stop-opacity="0"/><stop offset="1" stop-color="#542719" stop-opacity=".3"/>
+    </linearGradient>
+    <pattern id="tile" patternUnits="userSpaceOnUse" width="44" height="44">
+      <rect width="44" height="44" fill="#f5dfb7"/>
+      <path d="M0 12 12 0H32L44 12V32L32 44H12L0 32Z" fill="#f4deb4" stroke="#cda77c" stroke-width="1"/>
+      <path d="M2 13 13 2H31L42 13V31L31 42H13L2 31Z" fill="none" stroke="#fff0cd"/>
+      <path d="M0 11 11 0H0ZM33 0H44V11ZM0 33V44H11ZM33 44H44V33Z" fill="#8ca68a"/>
+      <path d="M0 5 5 0H0ZM39 0H44V5ZM0 39V44H5ZM39 44H44V39Z" fill="#537e71"/>
+      <path d="M22 16Q29 22 22 28Q15 22 22 16M16 22Q22 15 28 22Q22 29 16 22" fill="#daba8d" opacity=".6"/>
+    </pattern>
+    <pattern id="panels" width="70" height="46" patternUnits="userSpaceOnUse">
+      <rect width="70" height="46" fill="url(#wood)"/>
+      <rect x="4" y="3" width="62" height="38" rx="1" stroke="#d98f48" stroke-width="1.5" fill="#652f22"/>
+      <path d="M7 12q6 0 6-6h44q0 6 6 6v20q-6 0-6 6H13q0-6-6-6Z" fill="#984b2e" stroke="#c47b40"/>
+      <path d="M34 12 45 22 34 32 23 22Z" fill="none" stroke="#c17c41" stroke-width="2"/>
+    </pattern>
+    <pattern id="window" patternUnits="userSpaceOnUse" width="54" height="62">
+      <rect width="54" height="62" fill="url(#light)"/>
+      <path d="M1 0V62M27 0V62M0 13H54M0 50H54M1 26 27 13 53 26M1 36 27 50 53 36" fill="none" stroke="#915634" stroke-width="3"/>
+    </pattern>
+    <pattern id="wall" width="15" height="12" patternUnits="userSpaceOnUse">
+      <rect width="15" height="12" fill="#72907b" stroke="#455f54"/>
+      <path d="M1 10V1H13" stroke="#afbd90" fill="none"/>
+    </pattern>
+    <g id="lantern" stroke="#732d1d" stroke-linejoin="round">
+      <path d="M0 0V16" stroke-width="2"/>
+      <path d="M-5 54H5L6 72 1 70 0 74-6 72Z" fill="#c93927"/>
+      <path d="M-2 57V69M2 57V68" stroke="#ff9950"/>
+      <rect x="-10" y="12" width="20" height="45" rx="2" fill="#e6ac4d" stroke-width="2"/>
+      <rect x="-23" y="16" width="46" height="37" rx="17" fill="url(#silk)" stroke-width="2.2"/>
+      <path d="M-10 17Q-24 34-10 52M10 17Q24 34 10 52M-4 17Q-10 34-4 52M4 17Q10 34 4 52" stroke="#a93321" opacity=".7" fill="none"/>
+      <path d="M-17 21Q0 17 17 21M-17 48Q0 52 17 48" fill="none" stroke="#ffb655"/>
+      <path d="M0 27 7 34 0 41-7 34Z" fill="#ffe48b" stroke="#efaa3d"/>
+      <circle cy="59" r="3" fill="#ffc561"/>
+    </g>
+    <g id="steamer" stroke="#793f22" stroke-width="1.6">
+      <path d="M-19 0V9Q0 16 19 9V0" fill="#e9a64d"/>
+      <path d="M-18 6Q0 12 18 6" fill="none" stroke="#aa6537"/>
+      <ellipse rx="19" ry="4" fill="#ffd78c"/>
+      <ellipse rx="15" ry="2" fill="#af6530" stroke="none"/>
+    </g>
+    <g id="stack">
+      <use xlink:href="#steamer"/><use xlink:href="#steamer" y="-10"/><use xlink:href="#steamer" y="-20"/>
+      <path d="M-15-22Q-11-28-4-26T14-22" fill="#ffe2a2" stroke="#824320"/>
+    </g>
+    <g id="plant" stroke="#324d36" stroke-width="1.4">
+      <ellipse cy="3" rx="22" ry="6" fill="#643626" opacity=".35" stroke="none"/>
+      <path d="M-16-22H16L12 0Q0 6-12 0Z" fill="#be6137" stroke="#6f3828"/>
+      <path d="M-15-16Q0-12 15-16" stroke="#f9aa5c" stroke-width="4"/>
+      <path d="M0-22Q-25-43-17-59Q-3-56 0-22Q-5-59 8-68Q19-58 0-22Q12-53 23-47Q24-37 0-22Q26-38 26-20Q12-15 0-22Q-23-12-29-35Q-12-38 0-22" fill="#558557"/>
+      <path d="M0-22Q-4-57-30-53Q-32-39 0-22Q20-31 24-57Q7-61 0-22Q-6-32-2-50Q9-43 0-22" fill="#92ac57"/>
+    </g>
+  </defs>
+  <rect width="420" height="560" fill="url(#tile)"/>
+  <rect y="120" width="420" height="440" fill="url(#rim)"/>
+  <path d="M0 156 317 560H420V486L70 130H0ZM0 237 237 560H282L0 181Z" fill="#fffbd6" opacity=".32"/>
+  <path d="M0 130H420V148L0 158Z" fill="#864b2b" opacity=".22"/>
+  <path d="M0 134V560M420 134V560" stroke="#763e29" stroke-width="11"/>
+  <path d="M7 136V560M413 136V560" stroke="#d29759" stroke-width="3"/>
+  <rect width="420" height="105" fill="url(#window)"/>
+  <rect x="74" width="272" height="100" fill="url(#wall)" stroke="#4b2b20" stroke-width="5"/>
+  <rect x="133" y="24" width="154" height="70" fill="#4b3026" stroke="#8c4b2c" stroke-width="5"/>
+  <path d="M133 67H287M133 83H287" stroke="#d0874b" stroke-width="4"/>
+  <path d="M0 11H420M3 10V93M417 10V93M72 10V93M348 10V93" stroke="#512e20" stroke-width="14"/>
+  <path d="M0 9H420M3 10V93M417 10V93M72 10V93M348 10V93" stroke="url(#wood)" stroke-width="9"/>
+  <g fill="#fff0c1" stroke="#6a3425" stroke-width="1.5">
+    <rect x="82" y="24" width="19" height="49" rx="2"/>
+    <rect x="105" y="24" width="19" height="49" rx="2"/>
+    <circle cx="316" cy="48" r="21" stroke-width="3"/>
+    <circle cx="316" cy="48" r="17" stroke-dasharray="1 7.9"/>
+    <path d="M316 34V48L326 51" fill="none" stroke-width="2.5"/>
+  </g>
+  <g font-family="serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#943426">
+    <text x="91" y="40">蝦<tspan x="91" dy="16">餃</tspan></text>
+    <text x="114" y="40">燒<tspan x="114" dy="16">賣</tspan></text>
+    <path d="M86 64H97M109 64H120" stroke="#bc6535" stroke-width="2"/>
+  </g>
+  <rect x="124" y="3" width="172" height="51" rx="5" fill="#48271d" stroke="#341e18" stroke-width="3"/>
+  <rect x="129" y="8" width="162" height="41" rx="4" fill="#174942" stroke="#dda357" stroke-width="2"/>
+  <path d="M134 18Q140 18 140 12H280Q280 18 286 18V39Q280 39 280 45H140Q140 39 134 39Z" fill="none" stroke="#bd904b"/>
+  <text x="212" y="38" font-size="26" font-family="STKaiti,KaiTi,serif" text-anchor="middle" letter-spacing="5" font-weight="bold" fill="#ffe398">福滿茶樓</text>
+  <rect y="92" width="420" height="44" fill="url(#panels)"/>
+  <path d="M0 136H420" stroke="#512e25" stroke-width="7"/>
+  <path d="M0 134H420" stroke="#e89a50" stroke-width="2"/>
+  <rect y="85" width="420" height="14" fill="#bf7540" stroke="#512e25" stroke-width="3"/>
+  <path d="M0 87H420M0 93H420" stroke="#ffd189" stroke-width="2"/>
+  <use xlink:href="#stack" x="57" y="76"/>
+  <use xlink:href="#steamer" x="94" y="79"/>
+  <use xlink:href="#stack" x="163" y="77"/>
+  <use xlink:href="#stack" x="210" y="73"/>
+  <use xlink:href="#stack" x="257" y="77"/>
+  <use xlink:href="#steamer" x="363" y="79"/>
+  <use xlink:href="#steamer" x="363" y="69"/>
+  <use xlink:href="#lantern" x="35"/>
+  <use xlink:href="#lantern" x="385"/>
+  <use xlink:href="#plant" x="17" y="154"/>
+  <use xlink:href="#plant" x="404" y="154"/>
+  <use xlink:href="#plant" transform="translate(7 561) scale(1.28)"/>
+  <use xlink:href="#plant" transform="translate(413 561) scale(-1.28 1.28)"/>
+</svg>
